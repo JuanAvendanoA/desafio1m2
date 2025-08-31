@@ -47,15 +47,15 @@
     background-color: #cdc3e6;
 }
 
-.bt-primary:focus {
+.bt-primary:focus { /* Efecto focus para el botón nuevo chat */
     background-color: #bec1bb;
 }
 
-.container {
+.container { /* Contenedor principal */
     display: flex;
 }
 
-/* SECTION CONTACT */
+/* Seccion CONTACT */
 .contact {
     min-height: 100vh;
     display: flex;
@@ -64,14 +64,14 @@
     border-right: 1px solid #bec1bb;
 }
 
-.thumbnail {
+.thumbnail { /* Miniatura de contacto */
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 0.6rem 1.2rem;
     border: 1px solid #e8ebe4;
 }
-.thumbnail-newchat {
+.thumbnail-newchat { /* Miniatura de nuevo chat */
     display: flex;
     flex-grow: 1;
     align-items: center;
@@ -79,43 +79,43 @@
     border: 1px solid #e8ebe4;
 }
 
-.thumbnail-user {
+.thumbnail-user { /* Miniatura de usuario */
     display: flex;
     align-items: center;
 }
 
-.thumbnail-data {
+.thumbnail-data { /* Datos de la miniatura */
     margin-left: 1rem;
 }
 
-.thumbnail-state {
+.thumbnail-state { /* Estado de la miniatura */
     color: limegreen;
 }
 
-.thumbnail-img {
+.thumbnail-img { /* Imagen de la miniatura */
     width: 3rem;
     height: 3rem;
     border-radius: 50%;
 }
 
-.thumbnail-img-tiny {
+.thumbnail-img-tiny { /* Imagen de la miniatura pequeña */
     width: 2rem;
     height: 2rem;
     border-radius: 50%;
 }
 
-.thumbnail-icons {
+.thumbnail-icons { /* Iconos de la miniatura */
     display: flex;
     align-items: center;
     gap: 1rem;
     color: #828485;
 }
 
-.thumbnail-icons a {
+.thumbnail-icons a { /* Enlaces de los iconos de la miniatura */
     color: #828485;
 }
 
-/* SECTION MAIN */
+/* Seccion MAIN */
 .main {
     display: flex;
     flex-direction: column;
@@ -124,12 +124,12 @@
     width: 100%;
 }
 
-.main img {
+.main img { /* Imagen principal */
     width: 16rem;
     margin-bottom: 1.5rem;
 }
 
-.description {
+.description { /* Descripción de la imagen principal */
     width: 35rem;
     text-align: center;
     padding: 0 0.5rem;
